@@ -1,3 +1,3 @@
 source 'https://rubygems.org'
 
-gem 'rubocop', '1.92.1', require: false
+gem 'rubocop', '1.93.0', require: false
